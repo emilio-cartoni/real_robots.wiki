@@ -1,5 +1,6 @@
-After installation, you can launch real-robots-generate-goals to generate a file of goals.
+After installation, you can launch `real-robots-generate-goals` to generate a file of goals.
 
+```
 Usage: generate_goals.py [OPTIONS]
 
   Generates the specified number of goals and saves them in a file.
@@ -13,4 +14,4 @@ Options:
   --n_goals INTEGER  Number of goals to be generated
   --n_obj   INTEGER  Number of objects in the environment
   --help             Show this message and exit.
-
+```
